@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Republic Airways | Team Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,700;1,300;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<!--
+  Static developer example. Open index.html in a browser.
+  Same store layout as the SYK / NSTC homepage, branded for Republic Airways.
+  Announcements scroll above the header. Edit both matching lists in the announce section.
+  This store omits the supplier logo marquee, the custom-project request, the service bar, Trade Shows, Product Database, and the hero About Us button.
+
+  Placeholder links (href="#"). Suggested live routes:
+  Apparel & More apparel.html (headwear and bags live under this menu)
+  Marketing & Promo /marketing
+  Print Center /print-center
+  Tradeshows & Events /tradeshows-events
+  Recruiting Kits (under Tradeshows & Events)
+  Brands: Republic Airways, LIFT Academy, Brickyard Connection
+  My Account account.html
+  Cart checkout.html
+  Footer links follow the same pattern.
+
+  Category tiles use the shared coming-soon stand-in until photography is ready.
+  Hero: assets/videos/ra_banner_video.mp4 with the headline scrim on top.
+  Still option: assets/images/hero/ra_hero_banner_2.jpg (swap img/video in the hero block).
+  Logo: assets/logo/republic-airways-logo.png (full-color horizontal; do not crop or recolor).
+  Type: IBM Plex Sans per brand guide. Arial is the approved fallback.
+-->
+<body>
+  <!-- Inline icon set. Color comes from currentColor in CSS. -->
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6.25" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M15.2 15.2L20.5 20.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M5 19.4c1.3-3.1 3.7-4.6 7-4.6s5.7 1.5 7 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24">
+      <path d="M4 5h2.2l1.6 9.2h9.7l1.8-6.2H8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="10" cy="18.2" r="1.35" fill="currentColor"/>
+      <circle cx="16.2" cy="18.2" r="1.35" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-hanger" viewBox="0 0 24 24">
+      <circle cx="12" cy="5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M12 6.8v2.1M12 8.9L4.2 17.4h15.6L12 8.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24">
+      <rect x="3" y="10" width="18" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M3 14.5h18M12 10v10" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M12 10c-1.8 0-3.6-.8-3.6-2.6S10 4.6 12 7.2C14 4.6 15.6 4.8 15.6 7.4S13.8 10 12 10z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+    </symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24">
+      <path d="M7 3h7l5 5v13H7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M14 3v5h5M9.5 13h6M9.5 16.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="3.5" y="5" width="17" height="15.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M3.5 10h17M8 3.2v4M16 3.2v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 3.4l2.3 4.8 5.3.7-3.9 3.7.9 5.3L12 15.6 7.4 17.9l.9-5.3L4.4 8.9l5.3-.7L12 3.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24">
+      <path d="M13 2.2L4.8 13.6h6.2l-.8 8.2 8.8-12.2h-6.2l.2-7.4z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24">
+      <path d="M8 4h8v5.5a4 4 0 01-8 0V4z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M8 6.2H5.6A2.4 2.4 0 008 9.2M16 6.2h2.4A2.4 2.4 0 0116 9.2M12 13.6V17M9 20h6M10 17h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24">
+      <path d="M9 16.5h6M10 19.2h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M8.2 13.6a4.6 4.6 0 117.6 0c0 1.5-.9 2.2-1.5 2.8-.3.3-.3.6-.3.8h-4c0-.2 0-.5-.3-.8-.6-.6-1.5-1.3-1.5-2.8z" fill="none" stroke="currentColor" stroke-width="1.7"/>
+    </symbol>
+  </svg>
+
+  <!-- Change the lines below. Keep the second list identical so the scroll loops cleanly. -->
+  <section class="announce" aria-label="Announcements">
+    <div class="announce__track">
+      <ul class="announce__list">
+        <li>New products added weekly</li>
+        <li>Gift cards are great gifts for the holidays</li>
+        <li>Current holiday production time for apparel is 7 business days</li>
+      </ul>
+      <ul class="announce__list" aria-hidden="true">
+        <li>New products added weekly</li>
+        <li>Gift cards are great gifts for the holidays</li>
+        <li>Current holiday production time for apparel is 7 business days</li>
+      </ul>
+    </div>
+  </section>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <!-- Full-color horizontal Circle-of-Stars lockup. Do not crop, stretch, or recolor. -->
+        <img src="assets/logo/republic-airways-logo.png" alt="Republic Airways">
+      </a>
+
+      <!-- Wire action to the catalog search endpoint. -->
+      <form class="search" role="search" action="#" method="get">
+        <label class="visually-hidden" for="site-search">Search the site</label>
+        <input id="site-search" type="search" name="q" placeholder="Search the site." autocomplete="off">
+        <button type="submit" aria-label="Search">
+          <svg class="icon"><use href="#i-search"></use></svg>
+        </button>
+      </form>
+
+      <div class="header-tools">
+        <a href="#">
+          <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+          My Account
+        </a>
+        <a class="cart-link" href="#">
+          <svg class="icon" aria-hidden="true"><use href="#i-cart"></use></svg>
+          Cart
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Primary">
+    <div class="wrap">
+      <ul class="nav-list">
+        <li class="has-menu">
+          <a href="#" aria-haspopup="true">Apparel &amp; More <svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <!-- Headwear and Bags & Coolers live here. Men's, Women's, and other lines fly out to the right. -->
+          <ul class="menu">
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Men's <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Polos</a></li>
+                <li><a href="#">Casual</a></li>
+                <li><a href="#">Pullovers</a></li>
+                <li><a href="#">Dress Shirts</a></li>
+                <li><a href="#">Outerwear</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Women's <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Polos</a></li>
+                <li><a href="#">Casual</a></li>
+                <li><a href="#">Pullovers</a></li>
+                <li><a href="#">Dress Shirts</a></li>
+                <li><a href="#">Outerwear</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Workwear <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Hi-Vis</a></li>
+                <li><a href="#">Overalls</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Accessories <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Scarves</a></li>
+                <li><a href="#">Gloves</a></li>
+                <li><a href="#">Towels</a></li>
+                <li><a href="#">Blankets</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Headwear <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Structured</a></li>
+                <li><a href="#">Unstructured</a></li>
+                <li><a href="#">Snapback</a></li>
+                <li><a href="#">Fitted</a></li>
+                <li><a href="#">Beanie</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Bags <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Messengers</a></li>
+                <li><a href="#">Backpacks</a></li>
+                <li><a href="#">Totes</a></li>
+                <li><a href="#">Duffels</a></li>
+                <li><a href="#">Coolers</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Brands <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Republic Airways</a></li>
+                <li><a href="#">LIFT Academy</a></li>
+                <li><a href="#">Brickyard Connection</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="has-menu">
+          <a href="#" aria-haspopup="true">Marketing &amp; Promo <svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <!-- Single-level panel. No flyouts. -->
+          <ul class="menu">
+            <li><a href="#">Drinkware</a></li>
+            <li><a href="#">Outdoor &amp; Leisure</a></li>
+            <li><a href="#">Electronics</a></li>
+            <li><a href="#">Travel Essentials</a></li>
+            <li><a href="#">Desk &amp; Office</a></li>
+            <li><a href="#">Quick Turn</a></li>
+          </ul>
+        </li>
+        <li class="has-menu">
+          <a href="#" aria-haspopup="true">Print Center <svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <ul class="menu">
+            <li><a href="business-card.html">Business Cards</a></li>
+            <li><a href="#">Brochures</a></li>
+            <li><a href="#">Posters</a></li>
+            <li><a href="#">Postcards</a></li>
+            <li><a href="#">Flyers</a></li>
+            <li><a href="#">Stationery</a></li>
+            <li><a href="#">Stickers</a></li>
+          </ul>
+        </li>
+        <li class="has-menu">
+          <a href="#" aria-haspopup="true">Tradeshows &amp; Events <svg class="icon icon-chevron" aria-hidden="true"><use href="#i-chevron-down"></use></svg></a>
+          <!-- Recruiting Kits fly out to the right. Kit names omit "Kit" in the UI for now. -->
+          <ul class="menu">
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Recruiting Kits <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Corporate</a></li>
+                <li><a href="#">MX &amp; FA</a></li>
+                <li><a href="#">Corporate Ambassador</a></li>
+                <li><a href="#">K-12</a></li>
+                <li><a href="#">Ambassador</a></li>
+                <li><a href="#">Silver School Pilot</a></li>
+                <li><a href="#">Campus Collateral</a></li>
+                <li><a href="#">Gold School Pilot</a></li>
+                <li><a href="#">Diamond School Pilot</a></li>
+                <li><a href="#">Pilot</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Banners <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Vinyl</a></li>
+                <li><a href="#">Retractable</a></li>
+                <li><a href="#">Tabletop</a></li>
+                <li><a href="#">Step &amp; Repeat</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Table Covers <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Runners</a></li>
+                <li><a href="#">Throws</a></li>
+                <li><a href="#">Fitted</a></li>
+              </ul>
+            </li>
+            <li class="has-flyout">
+              <a href="#" aria-haspopup="true">Games <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+              <ul class="flyout">
+                <li><a href="#">Jeopardy</a></li>
+                <li><a href="#">Who Wants to Be a Millionaire</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Tents</a></li>
+            <li><a href="#">Giveaways</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <video class="hero__video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="assets/videos/ra_banner_video.mp4" type="video/mp4">
+      </video>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="wrap hero__content">
+        <h1>Team<br><span>Store</span></h1>
+        <p>Opportunity Elevated</p>
+      </div>
+      <!-- Same brand rule as the footer: thin red-to-blue line under the banner. -->
+      <hr class="hero-rule" aria-hidden="true">
+    </section>
+
+    <div class="wrap page-body">
+      <!-- Category tiles. Coming Soon stand-in until Republic photography is ready. -->
+      <section aria-label="Shop by category">
+        <div class="category-grid">
+          <a class="category-card" href="#">
+            <div class="category-card__photo">
+              <img src="assets/images/categories/coming-soon.jpg" alt="Image coming soon">
+            </div>
+            <span class="category-card__label">Apparel &amp; More <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__photo">
+              <img src="assets/images/categories/coming-soon.jpg" alt="Image coming soon">
+            </div>
+            <span class="category-card__label">Marketing &amp; Promo <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__photo">
+              <img src="assets/images/categories/coming-soon.jpg" alt="Image coming soon">
+            </div>
+            <span class="category-card__label">Tradeshows &amp; Events <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></span>
+          </a>
+
+          <a class="category-card" href="#">
+            <div class="category-card__photo">
+              <img src="assets/images/categories/coming-soon.jpg" alt="Image coming soon">
+            </div>
+            <span class="category-card__label">Print Center <svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <ul class="footer-nav">
+      <!-- Product Database stays out of this store. These open the store-info dialog on the matching tab. -->
+      <li><a href="#" data-about="faqs">FAQs</a></li>
+      <li><a href="#" data-about="contact">Contact Us</a></li>
+      <li><a href="#" data-about="shipping">Shipping Information</a></li>
+      <li><a href="#" data-about="policy">Return Policy</a></li>
+      <!-- Placeholder until the gift card route is wired. -->
+      <li><a href="#">Gift Cards</a></li>
+      <li><a href="e-catalogs.html">E-Catalogs</a></li>
+    </ul>
+    <hr class="footer-rule">
+    <div class="fine-print">
+      <p>&copy; 2026 Republic Airways. All rights reserved. | Powered by <a href="#">Proforma ProStores</a></p>
+    </div>
+  </footer>
+
+  <!-- Store info for footer links only. No hero About Us button. -->
+  <dialog class="modal modal--about" id="about" aria-labelledby="about-title">
+    <div class="modal__panel">
+      <div class="modal__head">
+        <h2 id="about-title">Store Information</h2>
+        <button type="button" class="modal__close" data-close-about aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="about-tabs" role="tablist" aria-label="Store information">
+        <button type="button" role="tab" id="tab-contact" data-about-tab="contact" aria-controls="panel-contact" aria-selected="false" tabindex="-1">Contact</button>
+        <button type="button" role="tab" id="tab-policy" data-about-tab="policy" aria-controls="panel-policy" aria-selected="false" tabindex="-1">Policy</button>
+        <button type="button" role="tab" id="tab-shipping" data-about-tab="shipping" aria-controls="panel-shipping" aria-selected="false" tabindex="-1">Shipping</button>
+        <button type="button" role="tab" id="tab-faqs" data-about-tab="faqs" aria-controls="panel-faqs" aria-selected="true">FAQs</button>
+      </div>
+
+      <div class="about-panel" id="panel-contact" role="tabpanel" data-about-panel="contact" aria-labelledby="tab-contact" hidden>
+        <h3>Contact</h3>
+        <p>Have questions or need assistance? Our team is here to help with product information, ordering, and special requests.</p>
+        <p>Phone: <a href="tel:3178850077">317-885-0077</a></p>
+        <p>For special requests, contact our team and include your desired in-hands date so we can assist you.</p>
+      </div>
+      <div class="about-panel" id="panel-policy" role="tabpanel" data-about-panel="policy" aria-labelledby="tab-policy" hidden>
+        <h3>Return &amp; Exchange Policy</h3>
+        <p>All items ordered through our store are custom-decorated and produced specifically for each order. Because these products are personalized, all sales are final and returns or exchanges are not accepted. We encourage you to carefully review product details, sizing, colors, and quantities before placing your order. If your order arrives damaged, defective, or incorrect, please contact our team at <a href="tel:3178850077">317-885-0077</a> so we can review the issue and assist with a resolution.</p>
+      </div>
+      <div class="about-panel" id="panel-shipping" role="tabpanel" data-about-panel="shipping" aria-labelledby="tab-shipping" hidden>
+        <h3>Shipping Information</h3>
+        <p>We offer reliable and cost-effective shipping solutions to ensure your orders arrive safely and on time. Because many of our products are custom-decorated, production and delivery times may vary depending on the items ordered, quantities, and shipping destination. We always strive to use the most efficient shipping method and can ship using our UPS account or your company's account if preferred. Once your order ships, tracking information will be provided so you can monitor its delivery. For special shipping requests, expedited delivery, or questions about your order, please contact our team at <a href="tel:3178850077">317-885-0077</a>.</p>
+      </div>
+      <div class="about-panel" id="panel-faqs" role="tabpanel" data-about-panel="faqs" aria-labelledby="tab-faqs">
+        <h3>Frequently Asked Questions</h3>
+        <!-- Questions are bold. No numbers, so the list reads as a stack of answers. -->
+        <ul class="about-faq">
+          <li><strong>How long will it take to receive my order?</strong> Production and delivery times vary depending on the products ordered, decoration requirements, and shipping destination. Estimated lead times are provided when available. If you have a specific deadline, please contact our team before placing your order.</li>
+          <li><strong>Can I return or exchange an item?</strong> All products are custom-decorated and produced specifically for your order. Therefore, all sales are final and returns or exchanges are not accepted. If your order arrives damaged, defective, or incorrect, please contact us so we can assist with a resolution.</li>
+          <li><strong>How do I know what size to order?</strong> Size charts are provided on applicable product pages to help you select the correct fit. Since sizing can vary between brands, we recommend reviewing the size chart before ordering. Custom-decorated apparel cannot be returned or exchanged due to sizing issues.</li>
+          <li><strong>Can I track my order?</strong> Yes! Once your order has shipped, tracking information will be provided so you can monitor its delivery. Please allow time for the carrier to update tracking details after your package has been picked up.</li>
+          <li><strong>Can I order just one item?</strong> Many of our products are available with no minimum order quantity, allowing you to purchase just one item. Some products may require minimum quantities depending on the manufacturer or decoration method. Any applicable minimums will be noted during the ordering process.</li>
+          <li><strong>Can I request a product that is not listed in the store?</strong> Absolutely! We have access to thousands of promotional products, apparel brands, and custom merchandise options beyond what is displayed in your store. Contact our team to discuss your needs.</li>
+          <li><strong>Can I ship my order to a different address or multiple locations?</strong> Yes! We offer shipping throughout the United States and internationally. We can also coordinate shipments to multiple locations for special projects, employee programs, and company events. Contact our team for assistance with multiple-destination orders.</li>
+          <li><strong>What if I need my order by a specific date?</strong> If you have an upcoming event or deadline, please contact us before placing your order to confirm production and shipping availability. For special requests, include your required in-hands date so our team can review the best options.</li>
+          <li><strong>What if an item is out of stock or backordered?</strong> Product availability can change based on manufacturer inventory and demand. If an item becomes unavailable after your order is placed, our team will work with you to identify an alternative product or provide an updated estimated availability date.</li>
+          <li><strong>Who do I contact if I have questions about my order?</strong> Our customer service team is available to assist with product questions, ordering, shipping, and special requests. Please contact Metro Printed Products at <a href="tel:3178850077">317-885-0077</a>, and we'll be happy to help.</li>
+        </ul>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/store.js"></script>
+  <script>
+    // Footer links open this dialog on the requested tab. There is no hero About Us control.
+    const aboutDialog = document.getElementById("about");
+    function showAbout(tabId) {
+      aboutDialog.querySelectorAll("[data-about-tab]").forEach(function (tab) {
+        const selected = tab.getAttribute("data-about-tab") === tabId;
+        tab.setAttribute("aria-selected", selected ? "true" : "false");
+        tab.tabIndex = selected ? 0 : -1;
+      });
+      aboutDialog.querySelectorAll("[data-about-panel]").forEach(function (panel) {
+        panel.hidden = panel.getAttribute("data-about-panel") !== tabId;
+      });
+      if (!aboutDialog.open) aboutDialog.showModal();
+    }
+    aboutDialog.querySelectorAll("[data-about-tab]").forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        showAbout(tab.getAttribute("data-about-tab"));
+      });
+    });
+    document.querySelectorAll("[data-about]").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        showAbout(link.getAttribute("data-about"));
+      });
+    });
+    aboutDialog.querySelectorAll("[data-close-about]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        aboutDialog.close();
+      });
+    });
+  </script>
+</body>
+</html>
